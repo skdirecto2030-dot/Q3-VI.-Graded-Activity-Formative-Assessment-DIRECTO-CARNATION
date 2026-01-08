@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Grade Calculator</title>
+</head>
+<body>
+
+  <h1>Grade Calculator</h1>
+
+  <input type="number" id="score" placeholder="Enter score">
+  <button onclick="calculate()">Calculate</button>
+
+  <p id="result"></p>
+
+  <script>
+    function calculate() {
+      let score = document.getElementById("score").value;
+      let result = document.getElementById("result");
+
+      if (score >= 75) {
+        result.textContent = "Passed";
+      } else {
+        result.textContent = "Failed";
+      }
+    }
+  </script>
+
+</body>
+</html>
